@@ -4,7 +4,7 @@
 * Apache
 * PHP
 * MYSQL
-* ADT
+* Android Studio
 
 (The easiest way is using the "Xampp" Application --> Download and Installation informations can be found 
 [here](http://www.apachefriends.org/de/xampp-windows.html))
@@ -21,8 +21,6 @@ So copy this to your xampp "htdocs" directory and rename it to "android-im".
 
 ### Database Setup
 The Tables will be created on the first index.php call.
-~Create a new MYSQL User and Database~
-~import the "android_im.sql" (could be found in the android-im folder) to your new created Database.~
 
 ### WebAPI Config
 open your index.php in the android-im folder and modifie the following Parameter to fit your needs:
@@ -31,9 +29,8 @@ $dbUsername = "DBUSERNAME";
 $dbPassword = "DBPASSWORD";
 $dbName = "DBNAME";`
 
-### ADT Project setup 
-If you have used the "built-in" Eclipse Git Tools, you should have the Project already in your Workspace and should be fine at this point
-else if you have downloaded the Zip you'll have to use the Eclipse Import function to get the Project to your workspace.
+### Android Studio Project setup 
+Simply import the github package into your Android Studio as new Project.
 
 ## Code Configuration for FirstRun
 You'll have to configure 1 thing in the code for your Environment.
